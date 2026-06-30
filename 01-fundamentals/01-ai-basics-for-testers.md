@@ -1,5 +1,7 @@
 # AI Basics For Testers
 
+If any AI word is unfamiliar, read `00-ai-terms-for-complete-beginners.md` first. This guide assumes only manual testing knowledge, not AI knowledge.
+
 ## What AI Is Good At
 
 AI is useful for:
@@ -38,4 +40,3 @@ The tester owns:
 - Bug validity.
 - Automation maintainability.
 - Release recommendation.
-

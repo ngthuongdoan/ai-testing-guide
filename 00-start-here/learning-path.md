@@ -5,6 +5,7 @@
 Outcome: You can ask AI clear questions, catch hallucinations, and turn messy requirements into useful testing notes.
 
 Read:
+- `01-fundamentals/00-ai-terms-for-complete-beginners.md`
 - `01-fundamentals/01-ai-basics-for-testers.md`
 - `01-fundamentals/02-prompting-basics.md`
 - `01-fundamentals/03-verification-and-hallucination.md`
@@ -46,4 +47,3 @@ Read:
 
 Practice:
 - `09-exercises/advanced-exercises.md`
-

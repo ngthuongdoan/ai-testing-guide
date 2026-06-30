@@ -16,7 +16,7 @@ Goal:
 
 Start with `00-start-here`, then follow the folders in order:
 
-1. `01-fundamentals`: How AI works, how to prompt, how to verify answers.
+1. `01-fundamentals`: Plain-language AI terms, how AI works, how to prompt, how to verify answers.
 2. `02-web-testing`: Use AI for web test planning and exploratory testing.
 3. `03-app-testing`: Use AI for mobile app testing and device coverage.
 4. `04-api-testing`: Use AI for API tests, schemas, edge cases, and contract checks.
@@ -29,6 +29,8 @@ Start with `00-start-here`, then follow the folders in order:
 ## Core Rule
 
 AI can accelerate testing, but the tester remains responsible for correctness.
+
+If an AI word is confusing, start with `01-fundamentals/00-ai-terms-for-complete-beginners.md`.
 
 Always check:
 - Is the answer based on the actual requirement?
@@ -47,4 +49,3 @@ Always check:
 6. Apply only what is relevant to the product.
 
 See `00-start-here/daily-ai-qa-workflow.md` for the full routine.
-
