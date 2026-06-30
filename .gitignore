@@ -1,0 +1,18 @@
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Node / Playwright examples
+node_modules/
+playwright-report/
+test-results/
+.env
+.env.*
+
+# Katalon local files
+Reports/
+bin/
+Libs/
+
