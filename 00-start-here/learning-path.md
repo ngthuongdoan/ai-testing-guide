@@ -1,5 +1,7 @@
 # Learning Path
 
+If learning with a partner over one weekend, use `00-start-here/weekend-teaching-plan.md` first.
+
 ## Phase 1: AI Fundamentals For QA
 
 Outcome: You can ask AI clear questions, catch hallucinations, and turn messy requirements into useful testing notes.

@@ -16,6 +16,7 @@ Goal:
 
 Start with `00-start-here`, then follow the folders in order:
 
+0. `00-start-here/weekend-teaching-plan.md`: Two-day teaching plan for learning this guide over a weekend.
 1. `01-fundamentals`: Plain-language AI terms, how AI works, how to prompt, how to verify answers.
 2. `02-web-testing`: Use AI for web test planning and exploratory testing.
 3. `03-app-testing`: Use AI for mobile app testing and device coverage.
